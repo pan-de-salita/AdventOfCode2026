@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "AV6zWp1ypuY=",
+  "success": true,
+  "projectFilePath": "/home/pan-de-salita/projects/personal/advent_of_code_2026/Day1/Day1.csproj",
+  "expectedPackageFiles": [
+    "/home/pan-de-salita/.nuget/packages/microsoft.netcore.app.host.linux-x64/10.0.15/microsoft.netcore.app.host.linux-x64.10.0.15.nupkg.sha512"
+  ],
+  "logs": []
+}

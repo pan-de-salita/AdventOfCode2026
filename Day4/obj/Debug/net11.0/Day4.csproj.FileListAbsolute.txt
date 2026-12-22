@@ -1,0 +1,16 @@
+/home/pan-de-salita/projects/personal/advent_of_code_2026/Day4/bin/Debug/net11.0/Day4
+/home/pan-de-salita/projects/personal/advent_of_code_2026/Day4/bin/Debug/net11.0/Day4.deps.json
+/home/pan-de-salita/projects/personal/advent_of_code_2026/Day4/bin/Debug/net11.0/Day4.runtimeconfig.json
+/home/pan-de-salita/projects/personal/advent_of_code_2026/Day4/bin/Debug/net11.0/Day4.runtimeconfig.dev.json
+/home/pan-de-salita/projects/personal/advent_of_code_2026/Day4/bin/Debug/net11.0/Day4.dll
+/home/pan-de-salita/projects/personal/advent_of_code_2026/Day4/bin/Debug/net11.0/Day4.pdb
+/home/pan-de-salita/projects/personal/advent_of_code_2026/Day4/obj/Debug/net11.0/Day4.GeneratedMSBuildEditorConfig.editorconfig
+/home/pan-de-salita/projects/personal/advent_of_code_2026/Day4/obj/Debug/net11.0/Day4.AssemblyInfoInputs.cache
+/home/pan-de-salita/projects/personal/advent_of_code_2026/Day4/obj/Debug/net11.0/Day4.AssemblyInfo.cs
+/home/pan-de-salita/projects/personal/advent_of_code_2026/Day4/obj/Debug/net11.0/Day4.csproj.CoreCompileInputs.cache
+/home/pan-de-salita/projects/personal/advent_of_code_2026/Day4/obj/Debug/net11.0/Day4.dll
+/home/pan-de-salita/projects/personal/advent_of_code_2026/Day4/obj/Debug/net11.0/refint/Day4.dll
+/home/pan-de-salita/projects/personal/advent_of_code_2026/Day4/obj/Debug/net11.0/Day4.pdb
+/home/pan-de-salita/projects/personal/advent_of_code_2026/Day4/obj/Debug/net11.0/Day4.genruntimeconfig.cache
+/home/pan-de-salita/projects/personal/advent_of_code_2026/Day4/obj/Debug/net11.0/ref/Day4.dll
+/home/pan-de-salita/projects/personal/advent_of_code_2026/Day4/obj/Debug/net11.0/Day4.csproj.Up2Date
