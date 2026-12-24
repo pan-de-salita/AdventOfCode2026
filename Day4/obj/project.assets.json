@@ -8,19 +8,19 @@
     "net11.0": []
   },
   "packageFolders": {
-    "/home/pan-de-salita/.nuget/packages/": {}
+    "/home/angelo/.nuget/packages/": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/pan-de-salita/projects/personal/advent_of_code_2026/Day4/Day4.csproj",
+      "projectUniqueName": "/home/angelo/projects/AdventOfCode2026/Day4/Day4.csproj",
       "projectName": "Day4",
-      "projectPath": "/home/pan-de-salita/projects/personal/advent_of_code_2026/Day4/Day4.csproj",
-      "packagesPath": "/home/pan-de-salita/.nuget/packages/",
-      "outputPath": "/home/pan-de-salita/projects/personal/advent_of_code_2026/Day4/obj/",
+      "projectPath": "/home/angelo/projects/AdventOfCode2026/Day4/Day4.csproj",
+      "packagesPath": "/home/angelo/.nuget/packages/",
+      "outputPath": "/home/angelo/projects/AdventOfCode2026/Day4/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "/home/pan-de-salita/.nuget/NuGet/NuGet.Config"
+        "/home/angelo/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net11.0"
@@ -68,7 +68,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/usr/lib64/dotnet/sdk/11.0.100/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "/usr/lib64/dotnet/sdk/11.0.101/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.Extensions.Caching.Abstractions": "(,11.0.32767]",

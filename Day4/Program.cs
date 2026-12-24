@@ -1,15 +1,13 @@
-﻿// var lines = File.ReadAllLines("puzzle_input.txt").Where(l => l.Length > 0);
-
-var lines = new List<string>() { "?rv" };
-
-Console.WriteLine($"\nANSWER: {lines.Sum(ShortestPeriod)}");
+﻿List<string> lines = new()
+{
+    string.Join("", File.ReadAllText("puzzle_input.txt").Replace("\n", "")),
+};
+Console.WriteLine($"ANSWER: {lines.Sum(ShortestPeriod)}");
 
 static int ShortestPeriod(string barcode)
 {
     for (int p = 1; p < barcode.Length; p++)
     {
-        Console.WriteLine($"--------------");
-        Console.WriteLine($"period: {p}");
         if (Fits(barcode, p))
             return p;
     }
@@ -18,17 +16,19 @@ static int ShortestPeriod(string barcode)
 
 static bool Fits(string barcode, int p)
 {
-    Console.WriteLine("=======");
+    // r: the set of positions spaced p apart that share a residual
     for (int r = 0; r < p; r++)
     {
-        Console.WriteLine($"remainder: {r}");
-        char seen = '?';
-        for (int j = r; j < barcode.Length; j += p)
+        // if a barcode is a length-p pattern repeated, then position j always uses
+        // pattern character j % p. so every position with the same residual r must
+        // hold the same color. that gives a simple test:
+        //
+        // a length p works exactly when, for every residual r from 0 to p - 1, the
+        // positions r, r+p, r+2p, ... contain at most one distinct non-? color.
+        char seen = '?'; // the first eal color found in the current group
+        for (int j = r; j < barcode.Length; j += p) // j stands for the position in the barcode
         {
             char c = barcode[j];
-            Console.WriteLine("+++++++");
-            Console.WriteLine($"character: {c}");
-            Console.WriteLine($"seen: {seen}");
             if (c == '?')
                 continue;
             if (seen == '?')
