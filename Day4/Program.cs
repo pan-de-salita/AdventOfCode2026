@@ -16,14 +16,14 @@ static int ShortestPeriod(string barcode)
 
 static bool Fits(string barcode, int p)
 {
-    // r: the set of positions spaced p apart that share a residual
+    // r: the set of positions spaced p apart that share a remainder
     for (int r = 0; r < p; r++)
     {
         // if a barcode is a length-p pattern repeated, then position j always uses
-        // pattern character j % p. so every position with the same residual r must
+        // pattern character j % p. so every position with the same remainder r must
         // hold the same color. that gives a simple test:
         //
-        // a length p works exactly when, for every residual r from 0 to p - 1, the
+        // a length p works exactly when, for every remainder r from 0 to p - 1, the
         // positions r, r+p, r+2p, ... contain at most one distinct non-? color.
         char seen = '?'; // the first eal color found in the current group
         for (int j = r; j < barcode.Length; j += p) // j stands for the position in the barcode
